@@ -1,0 +1,127 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  overflow-x: hidden;
+}
+
+/* Sidebar Style */
+.sidebar {
+  width: 180px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1b1f3b, #0d6efd);
+  position: fixed;
+  left: 0;
+  top: 20;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.sidebar-header {
+  background-color: rgba(255, 255, 255, 0.05);
+  animation: fadeIn 0.6s ease;
+}
+
+.sidebar-logo {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  animation: spinLogo 6s linear infinite;
+}
+
+.sidebar-title {
+  font-size: 16px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.sidebar .nav-link {
+  color: #cfd2e3;
+  font-weight: 500;
+  border-radius: 6px;
+  padding: 10px 15px;
+  margin: 4px 0;
+  transition: all 0.3s ease;
+}
+
+.sidebar .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transform: translateX(5px);
+}
+
+.sidebar .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-left: 4px solid #0dcaf0;
+}
+
+.sidebar {
+  scroll-behavior: smooth;
+}
+
+
+/* Animation Effects */
+@keyframes spinLogo {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .sidebar {
+    left: -250px;
+  }
+  .sidebar.show {
+    left: 0;
+  }
+}
+
+/* Admin Cards */
+.admin-card {
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.admin-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+.admin-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+.admin-card:hover .admin-icon {
+  transform: scale(1.2);
+}
+
+/* Table Hover */
+#teachersTable tbody tr:hover {
+  background-color: rgba(13,110,253,0.1);
+  transition: background-color 0.3s ease;
+}
+
+/* Search Box */
+#searchTable {
+  border-radius: 8px;
+  transition: box-shadow 0.3s ease;
+}
+#searchTable:focus {
+  box-shadow: 0 0 8px #0d6efd;
+  outline: none;
+}
+
+

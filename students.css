@@ -1,0 +1,23 @@
+table#studentsTable {
+  border-radius: 10px;
+  overflow: hidden;
+}
+table#studentsTable thead {
+  background: linear-gradient(90deg,#27ae60,#16a085);
+  color: white;
+}
+table#studentsTable tbody tr:hover {
+  background-color: #d4f0e3;
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+.modal-content {
+  border-radius: 15px;
+}
+.btn-success {
+  background: linear-gradient(90deg,#16a085,#27ae60);
+  border: none;
+}
+.btn-success:hover {
+  background: linear-gradient(90deg,#1abc9c,#2ecc71);
+}
